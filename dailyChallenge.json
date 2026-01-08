@@ -1,0 +1,272 @@
+[
+  {
+    "date": "2026-01-08",
+    "seed": 1001,
+    "climate": "sunny",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["normal"],
+    "name": "Fresh Start",
+    "description": "A perfect sunny day to warm up your jumping skills."
+  },
+  {
+    "date": "2026-01-09",
+    "seed": 1002,
+    "climate": "rain",
+    "focusEnemyTypes": ["crocodile"],
+    "focusPadTypes": ["ice"],
+    "name": "Slippery Slope",
+    "description": "Watch your step! The rain has made everything slippery."
+  },
+  {
+    "date": "2026-01-10",
+    "seed": 1003,
+    "climate": "desert",
+    "focusEnemyTypes": ["snake"],
+    "focusPadTypes": ["shrinking"],
+    "name": "Hot Potato",
+    "description": "The pads are crumbling in the heat. Move fast!"
+  },
+  {
+    "date": "2026-01-11",
+    "seed": 1004,
+    "climate": "night",
+    "focusEnemyTypes": ["dragonfly"],
+    "focusPadTypes": ["moving"],
+    "name": "Midnight Flyby",
+    "description": "Dragonflies are out in force under the moonlight."
+  },
+  {
+    "date": "2026-01-12",
+    "seed": 1005,
+    "climate": "winter",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["ice"],
+    "name": "Frostbite",
+    "description": "Stay cool, but don't freeze up on the ice pads."
+  },
+  {
+    "date": "2026-01-13",
+    "seed": 1006,
+    "climate": "space",
+    "focusEnemyTypes": ["bee"],
+    "focusPadTypes": ["moving"],
+    "name": "Astro-Bees",
+    "description": "Bees in space? Anything is possible in zero gravity."
+  },
+  {
+    "date": "2026-01-14",
+    "seed": 1007,
+    "climate": "sunny",
+    "focusEnemyTypes": ["bee"],
+    "focusPadTypes": ["normal"],
+    "name": "Buzz Kill",
+    "description": "A swarm is approaching. Dodge the stingers!"
+  },
+  {
+    "date": "2026-01-15",
+    "seed": 1008,
+    "climate": "rain",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["moving"],
+    "name": "Storm Chaser",
+    "description": "The current is strong today. Pads are moving fast."
+  },
+  {
+    "date": "2026-01-16",
+    "seed": 1009,
+    "climate": "desert",
+    "focusEnemyTypes": ["snake"],
+    "focusPadTypes": ["normal"],
+    "name": "Rattler's Canyon",
+    "description": "Snakes love the warm sand. Watch the edges!"
+  },
+  {
+    "date": "2026-01-17",
+    "seed": 1010,
+    "climate": "winter",
+    "focusEnemyTypes": ["crocodile"],
+    "focusPadTypes": ["ice"],
+    "name": "Cold Snap",
+    "description": "Crocs are hungry even in the cold."
+  },
+  {
+    "date": "2026-01-18",
+    "seed": 1011,
+    "climate": "night",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["shrinking"],
+    "name": "Dark & Dangerous",
+    "description": "Visibility is low and the ground is disappearing."
+  },
+  {
+    "date": "2026-01-19",
+    "seed": 1012,
+    "climate": "space",
+    "focusEnemyTypes": ["dragonfly"],
+    "focusPadTypes": ["mixed"],
+    "name": "Zero G",
+    "description": "Float through the cosmos, but watch out for flyers."
+  },
+  {
+    "date": "2026-01-20",
+    "seed": 1013,
+    "climate": "sunny",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["moving"],
+    "name": "Island Hopping",
+    "description": "Jump between moving islands in the sun."
+  },
+  {
+    "date": "2026-01-21",
+    "seed": 1014,
+    "climate": "rain",
+    "focusEnemyTypes": ["crocodile"],
+    "focusPadTypes": ["normal"],
+    "name": "Swamp Thing",
+    "description": "It's wet, muddy, and full of teeth."
+  },
+  {
+    "date": "2026-01-22",
+    "seed": 1015,
+    "climate": "desert",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["shrinking"],
+    "name": "Drying Up",
+    "description": "Water is scarce and the pads are shrinking fast."
+  },
+  {
+    "date": "2026-01-23",
+    "seed": 1016,
+    "climate": "night",
+    "focusEnemyTypes": ["snake"],
+    "focusPadTypes": ["mixed"],
+    "name": "Night Crawlers",
+    "description": "Things that go bump (and hiss) in the night."
+  },
+  {
+    "date": "2026-01-24",
+    "seed": 1017,
+    "climate": "winter",
+    "focusEnemyTypes": ["bee"],
+    "focusPadTypes": ["ice"],
+    "name": "Frozen Wings",
+    "description": "Ice pads make dodging bees much harder."
+  },
+  {
+    "date": "2026-01-25",
+    "seed": 1018,
+    "climate": "space",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["moving"],
+    "name": "Galaxy Jump",
+    "description": "A chaotic mix of enemies in the final frontier."
+  },
+  {
+    "date": "2026-01-26",
+    "seed": 1019,
+    "climate": "sunny",
+    "focusEnemyTypes": ["dragonfly"],
+    "focusPadTypes": ["shrinking"],
+    "name": "Quick Reflexes",
+    "description": "Fast flyers and disappearing ground. Good luck!"
+  },
+  {
+    "date": "2026-01-27",
+    "seed": 1020,
+    "climate": "rain",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["ice"],
+    "name": "Rain Dance",
+    "description": "A tricky combination of rain and ice."
+  },
+  {
+    "date": "2026-01-28",
+    "seed": 1021,
+    "climate": "desert",
+    "focusEnemyTypes": ["crocodile"],
+    "focusPadTypes": ["normal"],
+    "name": "Oasis Hunter",
+    "description": "The crocs have taken over the only water source."
+  },
+  {
+    "date": "2026-01-29",
+    "seed": 1022,
+    "climate": "night",
+    "focusEnemyTypes": ["bee"],
+    "focusPadTypes": ["moving"],
+    "name": "Neon Buzz",
+    "description": "Glowing bees on moving targets."
+  },
+  {
+    "date": "2026-01-30",
+    "seed": 1023,
+    "climate": "winter",
+    "focusEnemyTypes": ["snake"],
+    "focusPadTypes": ["ice"],
+    "name": "Slithering Snow",
+    "description": "Snakes on ice. Why did it have to be snakes?"
+  },
+  {
+    "date": "2026-01-31",
+    "seed": 1024,
+    "climate": "space",
+    "focusEnemyTypes": ["crocodile"],
+    "focusPadTypes": ["shrinking"],
+    "name": "Space Gator",
+    "description": "These space crocs are guarding the shrinking platforms."
+  },
+  {
+    "date": "2026-02-01",
+    "seed": 1025,
+    "climate": "sunny",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["mixed"],
+    "name": "February Sun",
+    "description": "A new month brings a chaotic mix of everything."
+  },
+  {
+    "date": "2026-02-02",
+    "seed": 1026,
+    "climate": "rain",
+    "focusEnemyTypes": ["dragonfly"],
+    "focusPadTypes": ["moving"],
+    "name": "Wet Wings",
+    "description": "Dragonflies are harder to spot in the rain."
+  },
+  {
+    "date": "2026-02-03",
+    "seed": 1027,
+    "climate": "desert",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["ice"],
+    "name": "Desert Frost",
+    "description": "A rare freeze in the desert makes for tricky jumping."
+  },
+  {
+    "date": "2026-02-04",
+    "seed": 1028,
+    "climate": "night",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["normal"],
+    "name": "Silent Night",
+    "description": "Peaceful looking, but the enemies are hiding."
+  },
+  {
+    "date": "2026-02-05",
+    "seed": 1029,
+    "climate": "winter",
+    "focusEnemyTypes": ["mixed"],
+    "focusPadTypes": ["shrinking"],
+    "name": "Melting Ice",
+    "description": "The ice is breaking apart! Jump quickly."
+  },
+  {
+    "date": "2026-02-06",
+    "seed": 1030,
+    "climate": "space",
+    "focusEnemyTypes": ["snake"],
+    "focusPadTypes": ["moving"],
+    "name": "Cosmic Serpent",
+    "description": "Giant space snakes on moving asteroids."
+  }
+]
